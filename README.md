@@ -12,4 +12,4 @@ Master's in Artificial Intelligence | Currently looking for **Data Analyst roles
 - **[Python Data Visualization](https://github.com/Karthikuppalapati444/Projects)**: COVID-19 data analysis and statistical distributions
 
 ## 📫 Contact
-[LinkedIn](https://www.linkedin.com/in/karthik-uppalapati44/) ·Email:(mailto:Kchowdary0504@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/karthik-uppalapati44/) · [Kchowdary0504@gmail.com](mailto:Kchowdary0504@gmail.com)
