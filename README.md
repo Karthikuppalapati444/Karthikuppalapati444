@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Karthik 👋
 
-<!--
-**Karthikuppalapati444/Karthikuppalapati444** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Analyst skilled in Excel, Python and Power BI. I turn messy data into clear dashboards and business insights.  
+Master's in Artificial Intelligence | Currently looking for **Data Analyst roles in Ireland** 🇮🇪
 
-Here are some ideas to get you started:
+## 🛠 Skills
+**Excel** (PivotTables, dashboards, data cleaning) · **Python** (Pandas, NumPy, Matplotlib, Seaborn, scikit-learn) · **Power BI** · **SQL**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📊 Featured projects
+- **[Retail Sales Analysis (Excel)](https://github.com/Karthikuppalapati444/irish-sales-analysis-excel)**: cleaned 370+ messy sales records and built an interactive sales dashboard
+- **[Customer Ticket Classifier (Python ML)](https://github.com/Karthikuppalapati444/Engineering-and-Evaluation-Meterics-CA)**: multi-stage Random Forest pipeline that classifies customer support tickets
+- **[Python Data Visualization](https://github.com/Karthikuppalapati444/Projects)**: COVID-19 data analysis and statistical distributions
+
+## 📫 Contact
+[LinkedIn](https://www.linkedin.com/in/karthik-uppalapati44/) ·Email:(mailto:Kchowdary0504@gmail.com)
